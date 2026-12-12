@@ -16,7 +16,7 @@ export default function Page() {
 					This page is a test for one of my sites I am working on.
 				</h1>
 				<p className="m-0 mt-2 w-full text-2xl text-(--primary-color) max-[480px]:text-xl">
-					Instance: 1.
+					Instance: 2.
 				</p>
 			</section>
 		</main>
