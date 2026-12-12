@@ -5,7 +5,7 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
 		rules: {
 			userAgent: "*",
 			allow: "/",
-			disallow: ["/not-found"],
+			disallow: ["/not-found", "/changingTest"],
 		},
 		sitemap: "https://www.malcolmjh.com/sitemap.xml",
 	};
